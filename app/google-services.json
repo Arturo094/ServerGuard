@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "965260592527",
+    "project_id": "serverguard-a2c14",
+    "storage_bucket": "serverguard-a2c14.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:965260592527:android:946b1ac0e207c9dc4d77fa",
+        "android_client_info": {
+          "package_name": "cl.inacap.serverguard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMqsKFIfmUAOhVc8_FvvtMsTeyxTA-72w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

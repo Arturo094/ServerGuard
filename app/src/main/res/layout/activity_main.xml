@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="30dp"
+    android:background="#F1F5F9">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ServerGuard"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#172554" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sistema de monitoreo IoT"
+        android:textSize="16sp"
+        android:textColor="#475569"
+        android:layout_marginBottom="35dp" />
+
+    <EditText
+        android:id="@+id/etCorreo"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Correo electrónico"
+        android:inputType="textEmailAddress"
+        android:autofillHints="emailAddress"
+        android:backgroundTint="#64748B"
+        android:textColor="#172554"
+        android:textColorHint="#475569"
+        android:layout_marginBottom="15dp" />
+
+    <EditText
+        android:id="@+id/etContrasena"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Contraseña"
+        android:inputType="textPassword"
+        android:autofillHints="password"
+        android:backgroundTint="#64748B"
+        android:textColor="#172554"
+        android:textColorHint="#475569"
+        android:layout_marginBottom="25dp" />
+
+    <Button
+        android:id="@+id/btnIngresar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Iniciar sesión"
+        android:backgroundTint="#1E40AF"
+        android:textColor="#FFFFFF" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ServerGuard IoT - INACAP"
+        android:textSize="12sp"
+        android:textColor="#64748B"
+        android:layout_marginTop="40dp" />
+
+</LinearLayout>
